@@ -1,16 +1,13 @@
-## Hi there 👋
+# Nero Lee
 
-<!--
-**kunkkanero/kunkkanero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我从 2008 年开始读网文。现在我在做 **书友伙伴**，想让书荒的人少翻几页榜单，就能找到一本今晚愿意点开试读的小说。
 
-Here are some ideas to get you started:
+- **书友伙伴** · [找一本书](https://www.shuyouhuoban.com/reading/) · [逛榜单](https://www.shuyouhuoban.com/reading/rankings/)
+- **AgentFlow Desktop** · [看项目](https://github.com/kunkkanero/agentflow-desktop)，把任务交给已有的桌面 AI 会话，区分「已发出」「已回复」和「已验收」。
+- **Usage History Dashboard** · [看项目](https://github.com/kunkkanero/usage-history-dashboard)，在本地整理使用记录，回看时间花在了哪里。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 最近上线
+
+- **2026-12-15 · 书友伙伴榜单**：可以按类别浏览，再用平台筛选；留在榜单页就能查看书籍详情。
+
+我也会在这里记录做产品时踩过的坑，以及怎么验证改动真的有用。
