@@ -8,6 +8,7 @@
 
 ### 最近上线
 
+- **2026-12-16 · 书友伙伴新增[起点男频热销榜](https://www.shuyouhuoban.com/reading/rankings/?platform=qidian&board=BD01-qidian-hotsales-male)**：单独查看男频前 100 名，原有起点畅销榜继续保留。
 - **2026-12-15 · 书友伙伴榜单**：可以按类别浏览，再用平台筛选；留在榜单页就能查看书籍详情。
 
 我也会在这里记录做产品时踩过的坑，以及怎么验证改动真的有用。
